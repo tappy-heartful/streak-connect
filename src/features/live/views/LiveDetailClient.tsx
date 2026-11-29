@@ -187,21 +187,21 @@ export default function LiveDetailClient({ id, initialLive }: LiveDetailClientPr
 
           {/* 注意事項 */}
           {live.caution && (
-            <div className="caution-box">
-              <h3>
+            <div className={styles.cautionBox}>
+              <h3 className={styles.cautionTitle}>
                 <i className="fa-solid fa-triangle-exclamation"></i> 注意事項
               </h3>
-              <p className={styles.liveNotesArea}>{live.caution}</p>
+              <p className={styles.cautionBody}>{live.caution}</p>
             </div>
           )}
 
           {/* 備考 */}
           {live.note && (
-            <div className="caution-box">
-              <h3>
+            <div className={styles.noteBox}>
+              <h3 className={styles.noteTitle}>
                 <i className="fa-solid fa-circle-info"></i> 備考
               </h3>
-              <p className={styles.liveNotesArea}>{live.note}</p>
+              <p className={styles.cautionBody}>{live.note}</p>
             </div>
           )}
 

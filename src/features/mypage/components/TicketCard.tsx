@@ -88,6 +88,16 @@ export function TicketCard({ ticket, onRefresh, onCopy }: TicketCardProps) {
                 " 様"}
             </p>
           )}
+
+          {/* 注意事項 */}
+          {live.caution && (
+            <div className={styles.cautionBox}>
+              <div className={styles.cautionTitle}>
+                <i className="fa-solid fa-triangle-exclamation"></i> 注意事項
+              </div>
+              <p className={styles.cautionBody}>{live.caution}</p>
+            </div>
+          )}
         </div>
 
         <div className={styles.ticketActions}>

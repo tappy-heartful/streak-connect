@@ -125,6 +125,26 @@ export default function TicketDetailClient({
           {formatPrice(live.advance || live.feeAdvance)} / 1名
         </p>
       </div>
+
+      {/* 注意事項 */}
+      {live.caution && (
+        <div className={styles.cautionBox}>
+          <h4 className={styles.cautionTitle}>
+            <i className="fa-solid fa-triangle-exclamation"></i> 注意事項
+          </h4>
+          <p className={styles.cautionBody}>{live.caution}</p>
+        </div>
+      )}
+
+      {/* 備考 */}
+      {live.note && (
+        <div className={styles.noteBox}>
+          <h4 className={styles.noteTitle}>
+            <i className="fa-solid fa-circle-info"></i> 備考
+          </h4>
+          <p className={styles.cautionBody}>{live.note}</p>
+        </div>
+      )}
     </div>
   );
 

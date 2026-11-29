@@ -151,6 +151,40 @@
   color: #ccc;
 }
 
+.cautionBox {
+  margin-top: 12px;
+  background: rgba(231, 33, 26, 0.08);
+  border: 1px solid rgba(231, 33, 26, 0.35);
+  border-left: 4px solid #e7211a;
+  border-radius: 4px;
+  padding: 12px 14px;
+  box-sizing: border-box;
+}
+
+.cautionTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: #ff5252;
+  margin: 0 0 6px 0;
+}
+
+.cautionTitle i {
+  color: #e7211a;
+  font-size: 0.95rem;
+}
+
+.cautionBody {
+  color: #e0e0e0;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 0;
+}
+
 .mypageGroupsList {
   margin-top: 10px;
   background: #222;
