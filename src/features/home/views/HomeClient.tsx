@@ -209,37 +209,6 @@ export default function HomeClient() {
         </div>
       </section>
 
-      {/* --- PAST LIVES --- */}
-      {!loadingLives && pastLives.length > 0 && (
-        <section className="content-section" style={{ paddingTop: 0 }}>
-          <div className="inner">
-            <h2
-              className="section-title"
-              style={{ fontSize: "1.2rem", opacity: 0.7 }}
-            >
-              <i className="fa-solid fa-clock-rotate-left" style={{ marginRight: "10px" }}></i>
-              PAST LIVES
-            </h2>
-            <div className={styles.ticketGrid}>
-              {pastLives.map((live) => (
-                <LiveCard
-                  key={live.id}
-                  live={live}
-                  userTickets={userTickets}
-                  isLoggedIn={!!user}
-                  onReserveClick={handleReserveClick}
-                />
-              ))}
-            </div>
-            <div style={{ textAlign: "center", marginTop: "20px" }}>
-              <p style={{ fontSize: "14px", color: "#888" }}>
-                過去のライブ詳細はアーカイブからご確認いただけます。
-              </p>
-            </div>
-          </div>
-        </section>
-      )}
-
       {/* --- CONCEPT --- */}
       <section className="content-section" id="concept">
         <div className="inner">
@@ -358,6 +327,34 @@ export default function HomeClient() {
           </div>
         </div>
       </section>
+
+      {/* --- PAST LIVES --- */}
+      {!loadingLives && pastLives.length > 0 && (
+        <section className="content-section">
+          <div className="inner">
+            <h2 className="section-title">
+              <i className="fa-solid fa-clock-rotate-left" style={{ marginRight: "10px", color: "#e7211a" }}></i>
+              PAST LIVES
+            </h2>
+            <div className={styles.ticketGrid}>
+              {pastLives.map((live) => (
+                <LiveCard
+                  key={live.id}
+                  live={live}
+                  userTickets={userTickets}
+                  isLoggedIn={!!user}
+                  onReserveClick={handleReserveClick}
+                />
+              ))}
+            </div>
+            <div style={{ textAlign: "center", marginTop: "20px" }}>
+              <p style={{ fontSize: "14px", color: "#888" }}>
+                過去のライブ詳細はアーカイブからご確認いただけます。
+              </p>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* --- HISTORY --- */}
       <section className={`content-section ${styles.bgDarker}`}>
